@@ -1,0 +1,21 @@
+{
+  "name": "node_backend_multitenancy_saas",
+  "version": "1.0.0",
+  "description": "Backend node Saas",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arthur10vieira/node_backend_multitenancy_saas.git"
+  },
+  "keywords": ["node", "backend", "saas", "multitenancy"],
+  "author": "Arthur Henrique Vieira Cambraia",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/arthur10vieira/node_backend_multitenancy_saas/issues"
+  },
+  "homepage": "https://github.com/arthur10vieira/node_backend_multitenancy_saas#readme"
+}
